@@ -1,0 +1,60 @@
+================================================================================
+STOCK PREDICTION MODEL PERFORMANCE REPORT
+================================================================================
+
+ OVERALL SUMMARY
+----------------------------------------
+Total stocks analyzed: 4
+Total models trained: 12
+Average accuracy: 58.3%
+Average confidence: 70.2%
+
+ STOCK CATEGORIZATION
+----------------------------------------
+ Excellent stocks (Acc>60%, Conf>60%): 4
+   AAPL: 66.2% acc, 76.9% conf (LogisticRegression)
+   GOOGL: 63.9% acc, 78.7% conf (LogisticRegression)
+   MSFT: 65.0% acc, 77.3% conf (LogisticRegression)
+   NVDA: 60.7% acc, 79.8% conf (LogisticRegression)
+
+ Good stocks (Acc>55%, Conf>57%): 0
+
+  Weak stocks (Acc<55%): 0
+
+🤖 MODEL TYPE PERFORMANCE
+----------------------------------------
+LogisticRegression:
+  Accuracy: 64.0% ± 2.3%
+  Confidence: 78.2% ± 1.3%
+  AUC: 0.708 ± 0.032
+RandomForest:
+  Accuracy: 53.8% ± 2.6%
+  Confidence: 60.0% ± 0.5%
+  AUC: 0.580 ± 0.012
+XGBoost:
+  Accuracy: 57.2% ± 1.4%
+  Confidence: 72.4% ± 0.7%
+  AUC: 0.610 ± 0.003
+
+ TOP PREDICTIVE FEATURES
+----------------------------------------
+ 1. momentum_acceleration_smooth: 0.0355
+ 2. momentum_acceleration_smooth_norm: 0.0332
+ 3. momentum_3d_smooth: 0.0102
+ 4. momentum_3d_norm: 0.0099
+ 5. momentum_3d: 0.0098
+ 6. momentum_3d_smooth_norm: 0.0092
+ 7. momentum_5d_norm: 0.0089
+ 8. momentum_7d: 0.0085
+ 9. momentum_5d: 0.0083
+10. momentum_7d_norm: 0.0081
+11. bb_position: 0.0072
+12. momentum_5d_smooth_norm: 0.0071
+13. volume_price_correlation: 0.0068
+14. volume_price_correlation_norm: 0.0066
+15. hl_volatility_smooth_norm: 0.0066
+
+ DEPLOYMENT RECOMMENDATIONS
+----------------------------------------
+Ready for deployment: 4 stocks
+Stocks: AAPL, GOOGL, MSFT, NVDA

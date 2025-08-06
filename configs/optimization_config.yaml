@@ -1,0 +1,10 @@
+confidence_level: 0.95
+constraints:
+  max_weight: 0.4
+  min_weight: 0.0
+  turnover_limit: 0.5
+risk_free_rate: 0.02
+transaction_costs:
+  fixed_cost: 0.005
+  linear_buy: 0.001
+  linear_sell: 0.001

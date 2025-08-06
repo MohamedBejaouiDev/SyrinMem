@@ -1,0 +1,17 @@
+features:
+  price_patterns: true
+  technical_indicators: true
+  volume_features: true
+preprocessing:
+  missing_data_method: forward_fill
+  normalization: min_max
+  outlier_threshold: 3.0
+sources:
+  yahoo_finance:
+    interval: 1d
+    period: 2y
+    symbols:
+    - AAPL
+    - GOOGL
+    - MSFT
+    - AMZN

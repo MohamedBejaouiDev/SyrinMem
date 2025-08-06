@@ -1,0 +1,11 @@
+Model,Avg_Accuracy,Avg_AUC,Avg_F1_Score,Avg_Training_Time,Complexity,Pros,Cons,Recommendation,Rank
+LogisticRegression,0.656,0.723,0.679,0.00s,Low,"Fast training, interpretable, good baseline performance","Linear assumptions, may miss complex patterns",Highly Recommended,1
+XGBoost,0.582,0.612,0.632,0.00s,High,"High performance, handles missing values, feature importance","Requires tuning, can overfit, slower training",Consider with Caution,2
+NeuralNetwork,0.576,0.596,0.630,0.41s,High,"Captures complex patterns, flexible architecture","Black box, requires more data, slow training",Consider with Caution,3
+SVM,0.565,0.561,0.645,1.34s,Medium-High,"Good for high-dimensional data, kernel trick","Slow on large datasets, requires scaling",Consider with Caution,4
+RandomForest,0.556,0.589,0.599,0.00s,Medium,"Handles non-linearity, feature importance, robust","Can overfit, less interpretable than linear models",Consider with Caution,5
+AdaBoost,0.555,0.579,0.579,3.60s,Medium,"Adaptive learning, combines weak learners","Sensitive to noise, can overfit",Consider with Caution,6
+DecisionTree,0.539,0.547,0.596,0.23s,Low-Medium,"Highly interpretable, handles non-linearity","Prone to overfitting, unstable",Not Recommended,7
+GradientBoosting,0.544,0.589,0.543,9.03s,High,"Sequential learning, good performance","Prone to overfitting, slower than RF",Not Recommended,8
+KNN,0.513,0.519,0.558,0.17s,Low,"Simple, no assumptions about data distribution","Computationally expensive, sensitive to irrelevant features",Not Recommended,9
+NaiveBayes,0.526,0.530,0.478,0.01s,Low,"Fast, works well with small datasets",Strong independence assumption,Not Recommended,10

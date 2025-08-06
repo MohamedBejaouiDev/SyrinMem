@@ -1,0 +1,11 @@
+model_type: RandomForest
+parameters:
+  max_depth: 20
+  min_samples_leaf: 2
+  min_samples_split: 5
+  n_estimators: 100
+  random_state: 42
+validation:
+  cv_folds: 5
+  shuffle: true
+  test_size: 0.2

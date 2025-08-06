@@ -1,0 +1,38 @@
+COMPREHENSIVE MODEL VALIDATION REPORT
+============================================================
+Generated: 2025-07-28 17:42:48
+
+🎯 CLASSIFICATION MODELS
+----------------------------------------
+
+📊 Test Classification:
+   Accuracy: 0.499
+   Precision: 0.617
+   Recall: 0.481
+   F1-Score: 0.541
+   AUC-ROC: 0.5164755027799908
+   Avg Confidence: 0.6847603874906525
+
+
+📈 REGRESSION MODELS
+----------------------------------------
+
+📊 Test Regression:
+   R² Score: 0.731
+   MAE: 0.0080
+   RMSE: 0.0102
+   MAPE: 251.11%
+   Directional Accuracy: 0.841
+   Correlation: 0.885
+
+
+🏆 MODEL COMPARISON
+----------------------------------------
+
+Classification Models (by Accuracy):
+         model_name  accuracy  auc_roc  f1_score
+Test Classification     0.499 0.516476  0.540788
+
+Regression Models (by R² Score):
+     model_name  r2_score      mae  directional_accuracy
+Test Regression  0.730995 0.008046                 0.841

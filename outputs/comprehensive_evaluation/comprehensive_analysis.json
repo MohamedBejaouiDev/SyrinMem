@@ -1,0 +1,54 @@
+{
+  "best_classification_model": {
+    "model": "LogisticRegression",
+    "avg_accuracy": 0.7064884040652419,
+    "std_accuracy": 0.02224505739469663,
+    "sectors": "4"
+  },
+  "sector_performance": {
+    "best_sector": {
+      "sector": "Consumer Staples",
+      "avg_accuracy": 0.6607981220657276,
+      "max_accuracy": 0.7238430583501007
+    },
+    "worst_sector": {
+      "sector": "Technology",
+      "avg_accuracy": 0.5968992248062016,
+      "max_accuracy": 0.6738513896766875
+    }
+  },
+  "confidence_filtering": {
+    "60%": {
+      "avg_coverage": 0.2171319227672908,
+      "avg_accuracy": 0.8722934502998513,
+      "models_with_data": 11
+    },
+    "70%": {
+      "avg_coverage": 0.17160355252388418,
+      "avg_accuracy": 0.9175273726971261,
+      "models_with_data": 11
+    },
+    "80%": {
+      "avg_coverage": 0.14767811055135627,
+      "avg_accuracy": 0.9220539005521895,
+      "models_with_data": 9
+    }
+  },
+  "deployment_readiness": {
+    "deployable_models": 7,
+    "total_models": 16,
+    "deployment_rate": 0.4375,
+    "deployable_by_sector": {
+      "Consumer Staples": 2,
+      "Financials": 2,
+      "Healthcare": 2,
+      "Technology": 1
+    }
+  },
+  "regression_performance": {
+    "avg_r2": 0.12420464519567448,
+    "avg_mae": 0.019101085661131667,
+    "models_above_r2_threshold": "3",
+    "models_below_mae_threshold": "4"
+  }
+}
